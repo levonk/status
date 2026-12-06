@@ -1,7 +1,7 @@
 url: https://api.cloudflare.com/client/v4/user/tokens/verify
 status: up
 code: 400
-responseTime: 114
-lastUpdated: 2026-12-06T00:08:49.512Z
+responseTime: 70
+lastUpdated: 2026-12-06T07:39:19.707Z
 startTime: 2026-08-10T07:25:51.158Z
 generator: Upptime <https://github.com/upptime/upptime>

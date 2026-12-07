@@ -1,7 +1,7 @@
 url: https://cloudflare-dns.com/dns-query?name=levonk.com&type=A
 status: up
 code: 200
-responseTime: 29
-lastUpdated: 2026-12-07T03:54:19.483Z
+responseTime: 211
+lastUpdated: 2026-12-07T14:29:11.978Z
 startTime: 2026-08-10T07:25:50.692Z
 generator: Upptime <https://github.com/upptime/upptime>

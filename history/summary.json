@@ -522,11 +522,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.github.com.ico",
     "slug": "git-hub-api",
     "status": "down",
-    "uptime": "96.52%",
-    "uptimeDay": "99.12%",
-    "uptimeWeek": "94.79%",
-    "uptimeMonth": "93.74%",
-    "uptimeYear": "96.52%",
+    "uptime": "96.51%",
+    "uptimeDay": "97.57%",
+    "uptimeWeek": "94.57%",
+    "uptimeMonth": "93.69%",
+    "uptimeYear": "96.51%",
     "time": 93,
     "timeDay": 84,
     "timeWeek": 65,
@@ -561,7 +561,7 @@
       "2026-12-21": 229,
       "2026-12-23": 140,
       "2026-12-25": 10,
-      "2026-12-26": 2
+      "2026-12-26": 25
     }
   },
   {
